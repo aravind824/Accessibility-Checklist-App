@@ -1,0 +1,8 @@
+# Accessibility Checklist App
+# This project uses only Python's standard library (tkinter, datetime,
+# dataclasses, textwrap, os). No third-party packages are required.
+#
+# Requirements:
+#   Python 3.8+
+#   tkinter (usually included with Python; on Linux install via:
+#            sudo apt-get install python3-tk)
